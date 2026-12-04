@@ -13,6 +13,6 @@ for i in input_data:
     else:
         counts[i] = 1
 
-print(counts)
+
 
 
